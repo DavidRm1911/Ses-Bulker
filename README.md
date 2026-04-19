@@ -1,5 +1,10 @@
 # SES Bulk Email Campaign Lambda
 
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat&logo=awslambda&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![SES](https://img.shields.io/badge/Amazon_SES-DD344C?style=flat&logo=amazonaws&logoColor=white)
+![S3](https://img.shields.io/badge/S3-569A31?style=flat&logo=amazons3&logoColor=white)
+
 ## Overview
 
 This AWS Lambda function sends personalized bulk email campaigns using Amazon SES (Simple Email Service). It reads recipient data from a CSV file stored in S3, personalizes HTML and text email templates with merge fields, and sends emails in controlled batches to respect SES rate limits.
